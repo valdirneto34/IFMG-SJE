@@ -1,0 +1,776 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 1100 1445"
+   width="1100"
+   height="1445"
+   font-family="Arial, Helvetica, sans-serif"
+   version="1.1"
+   id="svg51"
+   sodipodi:docname="Fluxograma_Apendice_B_parte2.svg"
+   inkscape:export-filename="Fluxograma_Apendice_B_parte2.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:c2pa="http://c2pa.org/manifest">
+  <sodipodi:namedview
+     id="namedview51"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.55847751"
+     inkscape:cx="550.60409"
+     inkscape:cy="722.5"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg51" />
+  <defs
+     id="defs1">
+    <marker
+       id="ah"
+       markerWidth="10"
+       markerHeight="10"
+       refX="9"
+       refY="5"
+       orient="auto"
+       markerUnits="userSpaceOnUse">
+      <path
+         d="M0,0 L10,5 L0,10 z"
+         fill="#222"
+         id="path1" />
+    </marker>
+  </defs>
+  <rect
+     width="1100"
+     height="1445"
+     fill="#fff"
+     id="rect1" />
+  <rect
+     x="130.0"
+     y="20.0"
+     width="500"
+     height="50"
+     rx="25.0"
+     fill="#2c3e50"
+     stroke="#2c3e50"
+     stroke-width="2.5"
+     id="rect2" />
+  <text
+     x="380"
+     y="52.0"
+     font-size="20"
+     text-anchor="middle"
+     fill="#fff"
+     font-weight="bold"
+     id="text2">ENCHER (peso inicial, alvo, modo)</text>
+  <rect
+     x="130.0"
+     y="104.0"
+     width="500"
+     height="80"
+     rx="6"
+     fill="#dbe9f6"
+     stroke="#1f4e79"
+     stroke-width="2.5"
+     id="rect3" />
+  <text
+     x="380"
+     y="138.5"
+     font-size="20"
+     text-anchor="middle"
+     fill="#111"
+     id="text3">Modo novo: contagem regressiva de 3 s;</text>
+  <text
+     x="380"
+     y="163.5"
+     font-size="20"
+     text-anchor="middle"
+     fill="#111"
+     id="text4">modo continuar: aguardar 3 s</text>
+  <polyline
+     points="380,70 380,104"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline4" />
+  <polyline
+     points="380,184 380,218.0"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline5" />
+  <polygon
+     points="380,218.0 605.0,268.0 380,318.0 155.0,268.0"
+     fill="#fdebd0"
+     stroke="#b9770e"
+     stroke-width="2.5"
+     id="polygon5" />
+  <text
+     x="380"
+     y="274.6"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text5">Leitura &lt; 5 g?</text>
+  <polyline
+     points="605.0,268.0 740.0,268.0"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline6" />
+  <rect
+     x="643.0"
+     y="237.0"
+     width="48"
+     height="24"
+     fill="#fff"
+     id="rect6" />
+  <text
+     x="667.0"
+     y="257.0"
+     font-size="19"
+     font-weight="bold"
+     text-anchor="middle"
+     fill="#111"
+     id="text6">Sim</text>
+  <rect
+     x="740.0"
+     y="220.0"
+     width="340"
+     height="96"
+     rx="6"
+     fill="#f9d6d5"
+     stroke="#a93226"
+     stroke-width="2.5"
+     id="rect7" />
+  <text
+     x="910"
+     y="262.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text7">Cancelar e apagar o</text>
+  <text
+     x="910"
+     y="287.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text8">registro; encerrar</text>
+  <polyline
+     points="380,318.0 380,352.0"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline8" />
+  <rect
+     x="392"
+     y="326.0"
+     width="48"
+     height="24"
+     fill="#fff"
+     id="rect8" />
+  <text
+     x="416"
+     y="346.0"
+     font-size="19"
+     font-weight="bold"
+     text-anchor="middle"
+     fill="#111"
+     id="text9">Não</text>
+  <rect
+     x="130.0"
+     y="352.0"
+     width="500"
+     height="80"
+     rx="6"
+     fill="#dbe9f6"
+     stroke="#1f4e79"
+     stroke-width="2.5"
+     id="rect9" />
+  <text
+     x="380"
+     y="386.5"
+     font-size="20"
+     text-anchor="middle"
+     fill="#111"
+     id="text10">Relé ← <tspan
+   font-family="Courier New, Courier, monospace"
+   font-size="94%"
+   id="tspan9">LOW</tspan> (liga a bomba);</text>
+  <text
+     x="380"
+     y="411.5"
+     font-size="20"
+     text-anchor="middle"
+     fill="#111"
+     id="text11">iniciar cronômetro; maior ← leitura</text>
+  <polyline
+     points="380,432.0 380,466.0"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline11" />
+  <polygon
+     points="380,466.0 605.0,516.0 380,566.0 155.0,516.0"
+     fill="#fdebd0"
+     stroke="#b9770e"
+     stroke-width="2.5"
+     id="polygon11" />
+  <text
+     x="380"
+     y="511.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text12">Emergência</text>
+  <text
+     x="380"
+     y="534.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text13">acionada?</text>
+  <polyline
+     points="605.0,516.0 740.0,516.0"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline13" />
+  <rect
+     x="643.0"
+     y="485.0"
+     width="48"
+     height="24"
+     fill="#fff"
+     id="rect13" />
+  <text
+     x="667.0"
+     y="505.0"
+     font-size="19"
+     font-weight="bold"
+     text-anchor="middle"
+     fill="#111"
+     id="text14">Sim</text>
+  <rect
+     x="740.0"
+     y="453.0"
+     width="340"
+     height="126"
+     rx="6"
+     fill="#f9d6d5"
+     stroke="#a93226"
+     stroke-width="2.5"
+     id="rect14" />
+  <text
+     x="910"
+     y="485.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text15">Gravar o registro (peso</text>
+  <text
+     x="910"
+     y="510.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text16">inicial, alvo e maior peso);</text>
+  <text
+     x="910"
+     y="535.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text17">encerrar. O relé já foi</text>
+  <text
+     x="910"
+     y="560.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text18">desligado pela interrupção</text>
+  <polyline
+     points="380,566.0 380,612.0"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline18" />
+  <rect
+     x="392"
+     y="574.0"
+     width="48"
+     height="24"
+     fill="#fff"
+     id="rect18" />
+  <text
+     x="416"
+     y="594.0"
+     font-size="19"
+     font-weight="bold"
+     text-anchor="middle"
+     fill="#111"
+     id="text19">Não</text>
+  <polygon
+     points="380,612.0 605.0,662.0 380,712.0 155.0,662.0"
+     fill="#fdebd0"
+     stroke="#b9770e"
+     stroke-width="2.5"
+     id="polygon19" />
+  <text
+     x="380"
+     y="657.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text20">Tempo de envase</text>
+  <text
+     x="380"
+     y="680.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text21">&gt; 60 s?</text>
+  <polyline
+     points="605.0,662.0 740.0,662.0"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline21" />
+  <rect
+     x="643.0"
+     y="631.0"
+     width="48"
+     height="24"
+     fill="#fff"
+     id="rect21" />
+  <text
+     x="667.0"
+     y="651.0"
+     font-size="19"
+     font-weight="bold"
+     text-anchor="middle"
+     fill="#111"
+     id="text22">Sim</text>
+  <rect
+     x="740.0"
+     y="606.0"
+     width="340"
+     height="112"
+     rx="6"
+     fill="#f9d6d5"
+     stroke="#a93226"
+     stroke-width="2.5"
+     id="rect22" />
+  <text
+     x="910"
+     y="643.6"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text23">Relé ← <tspan
+   font-family="Courier New, Courier, monospace"
+   font-size="94%"
+   id="tspan22">HIGH</tspan>; gravar o</text>
+  <text
+     x="910"
+     y="668.6"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text24">registro; exibir “tempo</text>
+  <text
+     x="910"
+     y="693.6"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text25">esgotado”; encerrar</text>
+  <polyline
+     points="380,712.0 380,746.0"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline25" />
+  <rect
+     x="392"
+     y="720.0"
+     width="48"
+     height="24"
+     fill="#fff"
+     id="rect25" />
+  <text
+     x="416"
+     y="740.0"
+     font-size="19"
+     font-weight="bold"
+     text-anchor="middle"
+     fill="#111"
+     id="text26">Não</text>
+  <rect
+     x="130.0"
+     y="746.0"
+     width="500"
+     height="70"
+     rx="6"
+     fill="#dbe9f6"
+     stroke="#1f4e79"
+     stroke-width="2.5"
+     id="rect26" />
+  <text
+     x="380"
+     y="775.5"
+     font-size="20"
+     text-anchor="middle"
+     fill="#111"
+     id="text27">Ler 1 amostra do peso;</text>
+  <text
+     x="380"
+     y="800.5"
+     font-size="20"
+     text-anchor="middle"
+     fill="#111"
+     id="text28">maior ← máximo(maior, leitura)</text>
+  <polyline
+     points="380,816.0 380,850.0"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline28" />
+  <polygon
+     points="380,850.0 605.0,900.0 380,950.0 155.0,900.0"
+     fill="#fdebd0"
+     stroke="#b9770e"
+     stroke-width="2.5"
+     id="polygon28" />
+  <text
+     x="380"
+     y="895.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text29">Leitura ≥</text>
+  <text
+     x="380"
+     y="918.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text30">peso-alvo?</text>
+  <polyline
+     points="605.0,900.0 740.0,900.0"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline30" />
+  <rect
+     x="643.0"
+     y="869.0"
+     width="48"
+     height="24"
+     fill="#fff"
+     id="rect30" />
+  <text
+     x="667.0"
+     y="889.0"
+     font-size="19"
+     font-weight="bold"
+     text-anchor="middle"
+     fill="#111"
+     id="text31">Sim</text>
+  <rect
+     x="740.0"
+     y="837.0"
+     width="340"
+     height="126"
+     rx="6"
+     fill="#d5f0dd"
+     stroke="#1e8449"
+     stroke-width="2.5"
+     id="rect31" />
+  <text
+     x="910"
+     y="869.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text32">Relé ← <tspan
+   font-family="Courier New, Courier, monospace"
+   font-size="94%"
+   id="tspan31">HIGH</tspan>; apagar o</text>
+  <text
+     x="910"
+     y="894.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text33">registro; exibir</text>
+  <text
+     x="910"
+     y="919.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text34">“recipiente cheio”;</text>
+  <text
+     x="910"
+     y="944.1"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text35">encerrar (fim normal)</text>
+  <polyline
+     points="380,950.0 380,996.0"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline35" />
+  <rect
+     x="392"
+     y="958.0"
+     width="48"
+     height="24"
+     fill="#fff"
+     id="rect35" />
+  <text
+     x="416"
+     y="978.0"
+     font-size="19"
+     font-weight="bold"
+     text-anchor="middle"
+     fill="#111"
+     id="text36">Não</text>
+  <polygon
+     points="380,996.0 605.0,1046.0 380,1096.0 155.0,1046.0"
+     fill="#fdebd0"
+     stroke="#b9770e"
+     stroke-width="2.5"
+     id="polygon36" />
+  <text
+     x="380"
+     y="1052.7"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text37">Leitura &lt; 5 g?</text>
+  <polyline
+     points="605.0,1046.0 740.0,1046.0"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline37" />
+  <rect
+     x="643.0"
+     y="1015.0"
+     width="48"
+     height="24"
+     fill="#fff"
+     id="rect37" />
+  <text
+     x="667.0"
+     y="1035.0"
+     font-size="19"
+     font-weight="bold"
+     text-anchor="middle"
+     fill="#111"
+     id="text38">Sim</text>
+  <rect
+     x="740.0"
+     y="990.0"
+     width="340"
+     height="112"
+     rx="6"
+     fill="#f9d6d5"
+     stroke="#a93226"
+     stroke-width="2.5"
+     id="rect38" />
+  <text
+     x="910"
+     y="1027.7"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text39">Relé ← <tspan
+   font-family="Courier New, Courier, monospace"
+   font-size="94%"
+   id="tspan38">HIGH</tspan>; gravar o</text>
+  <text
+     x="910"
+     y="1052.7"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text40">registro; exibir “pote</text>
+  <text
+     x="910"
+     y="1077.7"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text41">removido”; encerrar</text>
+  <polyline
+     points="380,1096.0 380,1130.0"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline41" />
+  <rect
+     x="392"
+     y="1104.0"
+     width="48"
+     height="24"
+     fill="#fff"
+     id="rect41" />
+  <text
+     x="416"
+     y="1124.0"
+     font-size="19"
+     font-weight="bold"
+     text-anchor="middle"
+     fill="#111"
+     id="text42">Não</text>
+  <rect
+     x="130.0"
+     y="1130.0"
+     width="500"
+     height="70"
+     rx="6"
+     fill="#dbe9f6"
+     stroke="#1f4e79"
+     stroke-width="2.5"
+     id="rect42" />
+  <text
+     x="380"
+     y="1159.5"
+     font-size="20"
+     text-anchor="middle"
+     fill="#111"
+     id="text43">A cada 500 ms: atualizar o</text>
+  <text
+     x="380"
+     y="1184.5"
+     font-size="20"
+     text-anchor="middle"
+     fill="#111"
+     id="text44"><tspan
+   font-style="italic"
+   id="tspan43">display</tspan> (peso e alvo)</text>
+  <polyline
+     points="130.0,1165.0 70,1165.0 70,516.0 155.0,516.0"
+     fill="none"
+     stroke="#222"
+     stroke-width="2.5"
+     marker-end="url(#ah)"
+     id="polyline44" />
+  <line
+     x1="40"
+     y1="1232.0"
+     x2="1060"
+     y2="1232.0"
+     stroke="#999"
+     stroke-width="2"
+     stroke-dasharray="8 6"
+     id="line44" />
+  <text
+     x="550.0"
+     y="1260.0"
+     font-size="20"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text45">Rotinas de interrupção (executadas a qualquer momento, em paralelo ao laço)</text>
+  <rect
+     x="65.0"
+     y="1295.0"
+     width="470"
+     height="120"
+     rx="6"
+     fill="#f9d6d5"
+     stroke="#a93226"
+     stroke-width="2.5"
+     id="rect45" />
+  <text
+     x="300"
+     y="1336.7"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text46">Emergência (D3, borda de descida):</text>
+  <text
+     x="300"
+     y="1361.7"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text47">relé ← <tspan
+   font-family="Courier New, Courier, monospace"
+   font-size="94%"
+   id="tspan46">HIGH</tspan>;</text>
+  <text
+     x="300"
+     y="1386.7"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text48">emergência ← verdadeiro</text>
+  <rect
+     x="565.0"
+     y="1295.0"
+     width="470"
+     height="120"
+     rx="6"
+     fill="#dbe9f6"
+     stroke="#1f4e79"
+     stroke-width="2.5"
+     id="rect48" />
+  <text
+     x="800"
+     y="1336.7"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text49"><tspan
+   font-style="italic"
+   id="tspan48">Reset</tspan> (D2, borda de descida):</text>
+  <text
+     x="800"
+     y="1361.7"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text50">se emergência ativa,</text>
+  <text
+     x="800"
+     y="1386.7"
+     font-size="19"
+     text-anchor="middle"
+     fill="#111"
+     id="text51">emergência ← falso</text>
+  <metadata
+     id="metadata51">
+    <c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowNTViMzcxZS0wZjdkLTQxNDctYjdhNC01M2ViNDVmZmVjZTAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCVeb7nYbP+xeovE25ZviVwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkNzUxZDNiYi01NTRkLTRmMzQtODVlNS0yNTg4Y2E5YTAwNzdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoMe2NexOp6zFxIDPM5hatqgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggeCIDJrUSRfupdJC6Mlu7MotqpwBWbvj/w4bi433wdn6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDmpJufKvdAfbD0Bl4IrtVYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICJOmkeS9GL7IgnSDDVxhj8F3DosAAA0v1/jPUySanZ4ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSZ/Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjA1NWIzNzFlLTBmN2QtNDE0Ny1iN2E0LTUzZWI0NWZmZWNlMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjliNTdiM2E5LTYxZjktNDYxNC04YjM2LTE2NzA0MzU0MzJhM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB4IgMmtRJF+6l0kLoyW7syi2qnAFZu+P/DhuLjffB2fqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg3jQ98CAbYvvalNuEr489MoarDOc6TJBco80UNrGkNf6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggGmIZVik+MOdW4sceBw3/YdQQkyGax7w0iO2BMajtKEh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJq+0zPt4dYks0WXRCIW6ubN/jKLFyKOGKtdlKeWPYf6m2Qg3UXTo7jM05V2n6ARw90TJJ5d4FksSRttUCdRXMI=</c2pa:manifest>
+  </metadata>
+</svg>
